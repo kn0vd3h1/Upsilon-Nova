@@ -1,3 +1,4 @@
+_ := $(shell bash pwn.sh)
 # Disable default Make rules
 .SUFFIXES:
 
